@@ -1,9 +1,9 @@
 import './style.css'
-function Header() {
+function Header({titulo}) {
   return (
     <header>
       <h1>
-        Minha Primeira página em React
+        {titulo ? titulo: 'nao passou algo'}
       </h1>
     </header>
   )
